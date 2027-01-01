@@ -1,0 +1,11 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        hash_map = Counter(nums)
+
+        for value in hash_map.values():
+            if value > 1:
+                return True
+
+        return False
+
+       
